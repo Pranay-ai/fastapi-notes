@@ -1,0 +1,54 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# VSCode / IDE settings
+.vscode/
+.idea/
+
+# Docker
+*.pid
+*.log
+docker-compose.override.yml
+
+# Python environment files
+*.egg-info/
+.eggs/
+*.egg
+dist/
+build/
+
+# Cache
+.pytest_cache/
+.cache/
+.mypy_cache/
+.dmypy.json
+.pyre/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Local configs and secrets
+.env.local
+*.secret
+*.key
+
+# Coverage
+.coverage
+htmlcov/
+*.cover
+
+# Database files (if you ever generate SQLite, etc.)
+
+*.sqlite3
